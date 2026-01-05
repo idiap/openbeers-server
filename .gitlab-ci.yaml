@@ -1,0 +1,15 @@
+default:
+  tags:
+    - docker
+    - linux
+
+stages:
+  - build-docker
+
+build-docker-job:
+  stage: build-docker
+  image: docker:git
+  variables:
+    IMAGE_TAG: openbeers.backend:$CI_COMMIT_REF_SLUG
+  script:
+    - docker build -f Dockerfile -t $IMAGE_TAG .

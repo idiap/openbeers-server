@@ -1,0 +1,17 @@
+{% extends "sqladmin/layout.html" %}
+{% block content %}
+<div class="col-12">
+  <div class="card">
+    <div class="card-header text-bg-danger">
+        <b>{{error_message}}</b>
+    </div>
+    <div class="card-body text-bg-danger">
+        <div>
+          {% for error_traceback_item in error_traceback_list %}
+          <tt>{{error_traceback_item}}</tt><br>
+          {% endfor %}
+        </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

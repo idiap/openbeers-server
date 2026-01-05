@@ -1,0 +1,407 @@
+﻿CECODID,CMERKM,CODTXTKD,CODTXTKF,CODTXTKI
+0,DOFFADR,Nein,Non,No
+0,GSCHUTZR,Nein,Non,No
+0,WKCHE,Nein,Non,No
+0,WMEHRG,Nein,Non,No
+1,DOFFADR,Ja,Oui,Sì
+1,GSCHUTZR,Ja,Oui,Sì
+1,WKCHE,Ja,Oui,Sì
+1,WMEHRG,Ja,Oui,Sì
+1001,GSTAT,projektiert,en projet,in progetto
+1002,GSTAT,bewilligt,autorisé,autorizzato
+1003,GSTAT,im Bau,en construction,in costruzione
+1004,GSTAT,bestehend,existant,esistente
+1005,GSTAT,nicht nutzbar,non utilisable,non utilizzabile
+1007,GSTAT,abgebrochen,démoli,demolito
+1008,GSTAT,nicht realisiert,non réalisé,non realizzato
+1010,GKAT,Prov. Unterkunft,Habitation prov.,Abitazione provvisoria
+1020,GKAT,Mit Wohnnutzung,Usage d'habitation,Edificio escl. abitativo
+1030,GKAT,Wohngebäude m. Nebennutzung,Bâtiment avec usage annexe,Edificio utilizz. access.
+1040,GKAT,Mit  teilw. Wohnnutzung,Part. à usage d'hab.,Edificio parz. abitativo
+1060,GKAT,Ohne Wohnnutzung,Sans usage d'habitation,Edificio non abitativo
+1080,GKAT,Sonderbau,Constr. particulière,Costruzione speciale
+1110,GKLAS,Gebäude mit 1 Wohnung,Maison à 1 logement,Ed. con 1 abitazione
+1121,GKLAS,Gebäude mit 2 Wohnungen,Maison à 2 logements,Ed. con 2 abitazioni
+1122,GKLAS,Gebäude mit 3+ Whgen,Maison à 3+ logements,Ed. con 3+ abitazioni
+1130,GKLAS,Wohngeb.f.Gemeinschaften,Habitat communautaire,Edificio comunitario
+1211,GKLAS,Hotelgebäude,Hôtel,Hotel
+1212,GKLAS,Andere Beherbergung,Autre hébergement,Altri edifici alloggio
+1220,GKLAS,Bürogebäude,Immeuble de bureaux,Edificio per uffici
+1230,GKLAS,Gross- und Einzelhandel,Bâtiment commercial,Com.ingrosso e dettaglio
+1231,GKLAS,Restaurants und Bars,Restaurants et bars,Ristoranti e bar
+1241,GKLAS,Verkehr / Kommunikation,Transport/communication,Trasporti/comunicazioni
+1242,GKLAS,Garagengebäude,Garage,Edificio di garage
+1251,GKLAS,Industriegebäude,Bâtiment industriel,Edificio industriale
+1252,GKLAS,"Behälter, Silo, Lager",Réserv./silo/entrepôt,Serbatoio/silo/deposito
+1261,GKLAS,Kultur-/Freizeitstätte,Bât. à usage cult./récr.,Ed. culturali/ricreativi
+1262,GKLAS,Museum / Bibliothek,Musée / bibliothèque,Museo / biblioteca
+1263,GKLAS,Schul-/Hochschulgebäude,Bât. enseign./recherche,Ed. scol / ist. ricerca
+1264,GKLAS,Krankenhaus,Hôpital/établ. de santé,Ospedali
+1265,GKLAS,Sporthalle,Salle de sport,Sale sportivi
+1271,GKLAS,Landw. Betriebsgebäude,Exploitation agricole,Ed. operativi agricoli
+1272,GKLAS,Kirche / Kultgebäude,Édifice cult./religieux,Ed. religiosi / di culto
+1273,GKLAS,Denkmal,Monument historique,Monumenti
+1274,GKLAS,Sonstiger Hochbau,Bâtiment non classé,Altri edifici
+1275,GKLAS,Andere kollektive Unterkünfte,Autres hébergements collectifs,Altr. ospitano collettività
+1276,GKLAS,Tierhaltung,Garde d'animaux,Tenuta di animali
+1277,GKLAS,Pflanzenbau,Cultures végétales,Colture vegetali
+1278,GKLAS,Andere landw. Geb.,Autres bât. d'expl. agr.,Altri fabbricati rurali
+3001,WSTAT,projektiert,en projet,in progetto
+3002,WSTAT,bewilligt,autorisée,autorizzata
+3003,WSTAT,im Bau,en construction,in costruzione
+3004,WSTAT,bestehend,existant,esistente
+3005,WSTAT,nicht nutzbar,non utilisable,non utilizzabile
+3007,WSTAT,aufgehoben,éliminé,eliminata
+3008,WSTAT,nicht realisiert,non réalisé,non realizzata
+3100,WSTWK,Parterre,Rez-de-chaussée,Pianterreno
+3101,WSTWK,12-31-99,1er étage,1° piano
+3102,WSTWK,01-31-00,2e étage,2° piano
+3103,WSTWK,02-29-00,3e étage,3° piano
+3104,WSTWK,03-31-00,4e étage,4° piano
+3105,WSTWK,04-30-00,5e étage,5° piano
+3106,WSTWK,05-31-00,6e étage,6° piano
+3107,WSTWK,06-30-00,7e étage,7° piano
+3108,WSTWK,07-31-00,8e étage,8° piano
+3109,WSTWK,08-31-00,9e étage,9° piano
+3110,WSTWK,09-30-00,10e étage,10° piano
+3111,WSTWK,10-31-00,11e étage,11° piano
+3112,WSTWK,11-30-00,12e étage,12° piano
+3113,WSTWK,12-13-99,13e étage,13° piano
+3114,WSTWK,12-14-99,14e étage,14° piano
+3115,WSTWK,12-15-99,15e étage,15° piano
+3116,WSTWK,12-16-99,16e étage,16° piano
+3117,WSTWK,12-17-99,17e étage,17° piano
+3118,WSTWK,12-18-99,18e étage,18° piano
+3119,WSTWK,12-19-99,19e étage,19° piano
+3120,WSTWK,12-20-99,20e étage,20° piano
+3121,WSTWK,12-21-99,21e étage,21° piano
+3122,WSTWK,12-22-99,22e étage,22° piano
+3123,WSTWK,12-23-99,23e étage,23° piano
+3124,WSTWK,12-24-99,24e étage,24° piano
+3125,WSTWK,12-25-99,25e étage,25° piano
+3126,WSTWK,12-26-99,26e étage,26° piano
+3127,WSTWK,12-27-99,27e étage,27° piano
+3128,WSTWK,12-28-99,28e étage,28° piano
+3129,WSTWK,12-29-99,29e étage,29° piano
+3130,WSTWK,12-30-99,30e étage,30° piano
+3131,WSTWK,12-31-99,31e étage,31° piano
+3132,WSTWK,11-30-31,32e étage,32° piano
+3133,WSTWK,11-30-32,33e étage,33° piano
+3134,WSTWK,11-30-33,34e étage,34° piano
+3135,WSTWK,11-30-34,35e étage,35° piano
+3136,WSTWK,11-30-35,36e étage,36° piano
+3137,WSTWK,11-30-36,37e étage,37° piano
+3138,WSTWK,11-30-37,38e étage,38° piano
+3139,WSTWK,11-30-38,39e étage,39° piano
+3140,WSTWK,11-30-39,40e étage,40° piano
+3141,WSTWK,11-30-40,41e étage,41° piano
+3142,WSTWK,11-30-41,42e étage,42° piano
+3143,WSTWK,11-30-42,43e étage,43° piano
+3144,WSTWK,11-30-43,44e étage,44° piano
+3145,WSTWK,11-30-44,45e étage,45° piano
+3146,WSTWK,11-30-45,46e étage,46° piano
+3147,WSTWK,11-30-46,47e étage,47° piano
+3148,WSTWK,11-30-47,48e étage,48° piano
+3149,WSTWK,11-30-48,49e étage,49° piano
+3150,WSTWK,11-30-49,50e étage,50° piano
+3151,WSTWK,11-30-50,51e étage,51° piano
+3152,WSTWK,11-30-51,52e étage,52° piano
+3153,WSTWK,11-30-52,53e étage,53° piano
+3154,WSTWK,11-30-53,54e étage,54° piano
+3155,WSTWK,11-30-54,55e étage,55° piano
+3156,WSTWK,11-30-55,56e étage,56° piano
+3157,WSTWK,11-30-56,57e étage,57° piano
+3158,WSTWK,11-30-57,58e étage,58° piano
+3159,WSTWK,11-30-58,59e étage,59° piano
+3160,WSTWK,11-30-59,60e étage,60° piano
+3161,WSTWK,11-30-60,61e étage,61° piano
+3162,WSTWK,11-30-61,62e étage,62° piano
+3163,WSTWK,11-30-62,63e étage,63° piano
+3164,WSTWK,11-30-63,64e étage,64° piano
+3165,WSTWK,11-30-64,65e étage,65° piano
+3166,WSTWK,11-30-65,66e étage,66° piano
+3167,WSTWK,11-30-66,67e étage,67° piano
+3168,WSTWK,11-30-67,68e étage,68° piano
+3169,WSTWK,12-31-68,69e étage,69° piano
+3170,WSTWK,11-30-69,70e étage,70° piano
+3171,WSTWK,11-30-70,71e étage,71° piano
+3172,WSTWK,11-30-71,72e étage,72° piano
+3173,WSTWK,11-30-72,73e étage,73° piano
+3174,WSTWK,11-30-73,74e étage,74° piano
+3175,WSTWK,11-30-74,75e étage,75° piano
+3176,WSTWK,11-30-75,76e étage,76° piano
+3177,WSTWK,11-30-76,77e étage,77° piano
+3178,WSTWK,11-30-77,78e étage,78° piano
+3179,WSTWK,11-30-78,79e étage,79° piano
+3180,WSTWK,11-30-79,80e étage,80° piano
+3181,WSTWK,11-30-80,81e étage,81° piano
+3182,WSTWK,11-30-81,82e étage,82° piano
+3183,WSTWK,11-30-82,83e étage,83° piano
+3184,WSTWK,11-30-83,84e étage,84° piano
+3185,WSTWK,11-30-84,85e étage,85° piano
+3186,WSTWK,11-30-85,86e étage,86° piano
+3187,WSTWK,11-30-86,87e étage,87° piano
+3188,WSTWK,11-30-87,88e étage,88° piano
+3189,WSTWK,11-30-88,89e étage,89° piano
+3190,WSTWK,11-30-89,90e étage,90° piano
+3191,WSTWK,11-30-90,91e étage,91° piano
+3192,WSTWK,11-30-91,92e étage,92° piano
+3193,WSTWK,11-30-92,93e étage,93° piano
+3194,WSTWK,11-30-93,94e étage,94° piano
+3195,WSTWK,11-30-94,95e étage,95° piano
+3196,WSTWK,11-30-95,96e étage,96° piano
+3197,WSTWK,11-30-96,97e étage,97° piano
+3198,WSTWK,11-30-97,98e étage,98° piano
+3199,WSTWK,11-30-98,99e étage,99° piano
+3401,WSTWK,1. Untergeschoss,1er sous-sol,1° sotteraneo
+3402,WSTWK,2. Untergeschoss,2e sous-sol,2° sotteraneo
+3403,WSTWK,3. Untergeschoss,3e sous-sol,3° sotteraneo
+3404,WSTWK,4. Untergeschoss,4e sous-sol,4° sotteraneo
+3405,WSTWK,5. Untergeschoss,5e sous-sol,5° sotteraneo
+3406,WSTWK,6. Untergeschoss,6e sous-sol,6° sotteraneo
+3407,WSTWK,7. Untergeschoss,7e sous-sol,7° sotteraneo
+3408,WSTWK,8. Untergeschoss,8e sous-sol,8° sotteraneo
+3409,WSTWK,9. Untergeschoss,9e sous-sol,9° sotteraneo
+3410,WSTWK,10. Untergeschoss,10e sous-sol,10° sotteraneo
+3411,WSTWK,11. Untergeschoss,11e sous-sol,11° sotteraneo
+3412,WSTWK,12. Untergeschoss,12e sous-sol,12° sotteraneo
+3413,WSTWK,13. Untergeschoss,13e sous-sol,13° sotteraneo
+3414,WSTWK,14. Untergeschoss,14e sous-sol,14° sotteraneo
+3415,WSTWK,15. Untergeschoss,15e sous-sol,15° sotteraneo
+3416,WSTWK,16. Untergeschoss,16e sous-sol,16° sotteraneo
+3417,WSTWK,17. Untergeschoss,17e sous-sol,17° sotteraneo
+3418,WSTWK,18. Untergeschoss,18e sous-sol,18° sotteraneo
+3419,WSTWK,19. Untergeschoss,19e sous-sol,19° sotteraneo
+4011,LTYP,Parzelle,Parcelle,Particella
+4012,LTYP,Anteil Stockwerkeigentum,Part de propriété par étage,Quota di proprietà per piani
+4013,LTYP,Gewöhnliches Miteigentum,Copropriété habituelle,Comproprietà abituale
+4014,LTYP,Konzession,Concession,Concessione
+4015,LTYP,SDR,DDP habituel,DDP abituale
+4016,LTYP,Bergwerk,Mine,Miniera
+7400,GWAERZH1,Kein Wärmeerzeuger,Pas de gén. de chaleur,Senza gen. di calore
+7400,GWAERZH2,Kein Wärmeerzeuger,Pas de gén. de chaleur,Senza gen. di calore
+7410,GWAERZH1,Wärmepumpe für ein Geb.,Pompe à chaleur pour un bât.,Pompa di calore per un ed.
+7410,GWAERZH2,Wärmepumpe für ein Geb.,Pompe à chaleur pour un bât.,Pompa di calore per un ed.
+7411,GWAERZH1,Wärmepumpe für mehr. Geb.,Pompe à chaleur pour plus. bât.,Pompa di calore per più ed.
+7411,GWAERZH2,Wärmepumpe für mehr. Geb.,Pompe à chaleur pour plus. bât.,Pompa di calore per più ed.
+7420,GWAERZH1,Thermische Solaranlage für ein Geb.,Solaire thermique pour un bât.,Imp. solare termico per un ed.
+7420,GWAERZH2,Thermische Solaranlage für ein Geb.,Solaire thermique pour un bât.,Imp. solare termico per un ed.
+7421,GWAERZH1,Therm. Solaranlage für mehr. Geb.,Solaire thermique pour plus. bât.,Imp. solare termico per più ed.
+7421,GWAERZH2,Therm. Solaranlage für mehr. Geb.,Solaire thermique pour plus. bât.,Imp. solare termico per più ed.
+7430,GWAERZH1,Heizkessel (gene.) für ein Geb.,Chaudière (gén.) pour un bât.,Caldaia (gen.) per un ed.
+7430,GWAERZH2,Heizkessel (gene.) für ein Geb.,Chaudière (gén.) pour un bât.,Caldaia (gen.) per un ed.
+7431,GWAERZH1,Heizkessel (gen.) für mehr. Geb.,Chaudière (gén.) pour plus. bât.,Caldaia (gen.) per più ed.
+7431,GWAERZH2,Heizkessel (gen.) für mehr. Geb.,Chaudière (gén.) pour plus. bât.,Caldaia (gen.) per più ed.
+7432,GWAERZH1,Heizkessel nicht kond. für ein Geb.,Chaudière stand. pour un bât.,Caldaia stand. per un ed.
+7432,GWAERZH2,Heizkessel nicht kond. für ein Geb.,Chaudière stand. pour un bât.,Caldaia stand. per un ed.
+7433,GWAERZH1,Heizkessel nicht kond. mehr. Geb.,Chaudière stand. pour plus. bât.,Caldaia stand. per più ed.
+7433,GWAERZH2,Heizkessel nicht kond. mehr. Geb.,Chaudière stand. pour plus. bât.,Caldaia stand. per più ed.
+7434,GWAERZH1,Heizkessel kond. für ein Geb.,Chaudière à cond. pour un bât.,Caldaia a cond. per un ed.
+7434,GWAERZH2,Heizkessel kond. für ein Geb.,Chaudière à cond. pour un bât.,Caldaia a cond. per un ed.
+7435,GWAERZH1,Heizkessel konde. für mehr. Geb.,Chaudière à cond. pour plus. bât.,Caldaia a cond. per più ed.
+7435,GWAERZH2,Heizkessel konde. für mehr. Geb.,Chaudière à cond. pour plus. bât.,Caldaia a cond. per più ed.
+7436,GWAERZH1,Ofen,Poêle,Stufa
+7436,GWAERZH2,Ofen,Poêle,Stufa
+7440,GWAERZH1,Wärmekraftkopplungsanlage ein Geb.,Couplage chaleur-force pour un bât.,Cogen. eletrica-termica per un ed.
+7440,GWAERZH2,Wärmekraftkopplungsanlage ein Geb.,Couplage chaleur-force pour un bât.,Cogen. eletrica-termica per un ed.
+7441,GWAERZH1,Wärmekraftkopplungsanlage mehr. Geb.,Couplage chaleur-force plus. bât.,Cogen. elettrica-termica per più ed.
+7441,GWAERZH2,Wärmekraftkopplungsanlage mehr. Geb.,Couplage chaleur-force plus. bât.,Cogen. elettrica-termica per più ed.
+7450,GWAERZH1,Elektro-Zentralheizung ein Geb.,Central électrique pour un bât.,Centrale elettrico per un ed.
+7450,GWAERZH2,Elektro-Zentralheizung ein Geb.,Central électrique pour un bât.,Centrale elettrico per un ed.
+7451,GWAERZH1,Elektro-Zentralheizung mehr. Geb.,Central électrique pour plus. bât.,Centrale elettrico per più ed.
+7451,GWAERZH2,Elektro-Zentralheizung mehr. Geb.,Central électrique pour plus. bât.,Centrale elettrico per più ed.
+7452,GWAERZH1,Elektro direkt,Electrique direct,Radiatori elettrici
+7452,GWAERZH2,Elektro direkt,Electrique direct,Radiatori elettrici
+7460,GWAERZH1,Wärmetauscher für ein Geb.,Echangeur de chaleur pour un bât.,Scambiatore per telerisc. per un ed.
+7460,GWAERZH2,Wärmetauscher für ein Geb.,Echangeur de chaleur pour un bât.,Scambiatore per telerisc. per un ed.
+7461,GWAERZH1,Wärmetauscher für mehr. Geb.,Echangeur de chaleur pour plus. bât.,Scambiatore telerisc. per più ed.
+7461,GWAERZH2,Wärmetauscher für mehr. Geb.,Echangeur de chaleur pour plus. bât.,Scambiatore telerisc. per più ed.
+7499,GWAERZH1,Andere,Autre,Altro
+7499,GWAERZH2,Andere,Autre,Altro
+7500,GENH1,Keine,Aucune,Nessuna
+7500,GENH2,Keine,Aucune,Nessuna
+7500,GENW1,Keine,Aucune,Nessuna
+7500,GENW2,Keine,Aucune,Nessuna
+7501,GENH1,Luft,Air,Aria
+7501,GENH2,Luft,Air,Aria
+7501,GENW1,Luft,Air,Aria
+7501,GENW2,Luft,Air,Aria
+7510,GENH1,Erdwärme (generisch),Géothermie (générique),Geotermia (generica)
+7510,GENH2,Erdwärme (generisch),Géothermie (générique),Geotermia (generica)
+7510,GENW1,Erdwärme (generisch),Géothermie (générique),Geotermia (generica)
+7510,GENW2,Erdwärme (generisch),Géothermie (générique),Geotermia (generica)
+7511,GENH1,Erdwärmesonde,Sonde géothermique,Sonda geotermica
+7511,GENH2,Erdwärmesonde,Sonde géothermique,Sonda geotermica
+7511,GENW1,Erdwärmesonde,Sonde géothermique,Sonda geotermica
+7511,GENW2,Erdwärmesonde,Sonde géothermique,Sonda geotermica
+7512,GENH1,Erdregister,Serpentin géothermique,Serpentina geotermica
+7512,GENH2,Erdregister,Serpentin géothermique,Serpentina geotermica
+7512,GENW1,Erdregister,Serpentin géothermique,Serpentina geotermica
+7512,GENW2,Erdregister,Serpentin géothermique,Serpentina geotermica
+7513,GENH1,Wasser,Eau,Aqua
+7513,GENH2,Wasser,Eau,Aqua
+7513,GENW1,Wasser,Eau,Aqua
+7513,GENW2,Wasser,Eau,Aqua
+7520,GENH1,Gas,Gaz,Gas
+7520,GENH2,Gas,Gaz,Gas
+7520,GENW1,Gas,Gaz,Gas
+7520,GENW2,Gas,Gaz,Gas
+7530,GENH1,Heizöl,Mazout,Olio da riscaldamento
+7530,GENH2,Heizöl,Mazout,Olio da riscaldamento
+7530,GENW1,Heizöl,Mazout,Olio da riscaldamento
+7530,GENW2,Heizöl,Mazout,Olio da riscaldamento
+7540,GENH1,Holz (generisch),Bois (générique),Legna (generica)
+7540,GENH2,Holz (generisch),Bois (générique),Legna (generica)
+7540,GENW1,Holz (generisch),Bois (générique),Legna (generica)
+7540,GENW2,Holz (generisch),Bois (générique),Legna (generica)
+7541,GENH1,Holz (Stückholz),Bois (bûches),Legna (ceppi)
+7541,GENH2,Holz (Stückholz),Bois (bûches),Legna (ceppi)
+7541,GENW1,Holz (Stückholz),Bois (bûches),Legna (ceppi)
+7541,GENW2,Holz (Stückholz),Bois (bûches),Legna (ceppi)
+7542,GENH1,Holz (Pellets),Bois (granulés - pellets),Legna (granulati pellet)
+7542,GENH2,Holz (Pellets),Bois (granulés - pellets),Legna (granulati pellet)
+7542,GENW1,Holz (Pellets),Bois (granulés - pellets),Legna (granulati pellet)
+7542,GENW2,Holz (Pellets),Bois (granulés - pellets),Legna (granulati pellet)
+7543,GENH1,Holz (Schnitzel),"Bois (bois déchiqueté, copeaux)","Legna (cippato, trucioli)"
+7543,GENH2,Holz (Schnitzel),"Bois (bois déchiqueté, copeaux)","Legna (cippato, trucioli)"
+7543,GENW1,Holz (Schnitzel),"Bois (bois déchiqueté, copeaux)","Legna (cippato, trucioli)"
+7543,GENW2,Holz (Schnitzel),"Bois (bois déchiqueté, copeaux)","Legna (cippato, trucioli)"
+7550,GENH1,Abwärme,Rejets thermiques,Scarichi termici (nell'edificio)
+7550,GENH2,Abwärme,Rejets thermiques,Scarichi termici (nell'edificio)
+7550,GENW1,Abwärme,Rejets thermiques,Scarichi termici (nell'edificio)
+7550,GENW2,Abwärme,Rejets thermiques,Scarichi termici (nell'edificio)
+7560,GENH1,Elektrizität,Electricité,Elettricità
+7560,GENH2,Elektrizität,Electricité,Elettricità
+7560,GENW1,Elektrizität,Electricité,Elettricità
+7560,GENW2,Elektrizität,Electricité,Elettricità
+7570,GENH1,Sonne (thermisch),Soleil (thermique),Sole (termico)
+7570,GENH2,Sonne (thermisch),Soleil (thermique),Sole (termico)
+7570,GENW1,Sonne (thermisch),Soleil (thermique),Sole (termico)
+7570,GENW2,Sonne (thermisch),Soleil (thermique),Sole (termico)
+7580,GENH1,Fernwärme (generisch),Chaleur à distance (gén.),Calore a distanza (generico)
+7580,GENH2,Fernwärme (generisch),Chaleur à distance (gén.),Calore a distanza (generico)
+7580,GENW1,Fernwärme (generisch),Chaleur à distance (gén.),Calore a distanza (generico)
+7580,GENW2,Fernwärme (generisch),Chaleur à distance (gén.),Calore a distanza (generico)
+7581,GENH1,Fernwärme (Hochtemperatur),Chaleur à distance (haute temp.),Calore a distanza (alta temp.)
+7581,GENH2,Fernwärme (Hochtemperatur),Chaleur à distance (haute temp.),Calore a distanza (alta temp.)
+7581,GENW1,Fernwärme (Hochtemperatur),Chaleur à distance (haute temp.),Calore a distanza (alta temp.)
+7581,GENW2,Fernwärme (Hochtemperatur),Chaleur à distance (haute temp.),Calore a distanza (alta temp.)
+7582,GENH1,Fernwärme (Niedertemperatur),Chaleur à distance (basse temp.),Calore a distanza (bassa temp.)
+7582,GENH2,Fernwärme (Niedertemperatur),Chaleur à distance (basse temp.),Calore a distanza (bassa temp.)
+7582,GENW1,Fernwärme (Niedertemperatur),Chaleur à distance (basse temp.),Calore a distanza (bassa temp.)
+7582,GENW2,Fernwärme (Niedertemperatur),Chaleur à distance (basse temp.),Calore a distanza (bassa temp.)
+7598,GENH1,Unbestimmt,Indéterminé,Indeterminata
+7598,GENH2,Unbestimmt,Indéterminé,Indeterminata
+7598,GENW1,Unbestimmt,Indéterminé,Indeterminata
+7598,GENW2,Unbestimmt,Indéterminé,Indeterminata
+7599,GENH1,Andere,Autre,Altro
+7599,GENH2,Andere,Autre,Altro
+7599,GENW1,Andere,Autre,Altro
+7599,GENW2,Andere,Autre,Altro
+7600,GWAERZW1,Kein Wärmeerzeuger,Pas de gén. de chaleur,Senza gen. di calore
+7600,GWAERZW2,Kein Wärmeerzeuger,Pas de gén. de chaleur,Senza gen. di calore
+7610,GWAERZW1,Wärmepumpe,Pompe à chaleur,Pompa di calore
+7610,GWAERZW2,Wärmepumpe,Pompe à chaleur,Pompa di calore
+7620,GWAERZW1,Thermische Solaranlage,Solaire thermique,Impianto solare termico
+7620,GWAERZW2,Thermische Solaranlage,Solaire thermique,Impianto solare termico
+7630,GWAERZW1,Heizkessel (generisch),Chaudière (générique),Caldaia (generica)
+7630,GWAERZW2,Heizkessel (generisch),Chaudière (générique),Caldaia (generica)
+7632,GWAERZW1,Heizkessel nicht kondensierend,Chaudière standard,Caldaia standard
+7632,GWAERZW2,Heizkessel nicht kondensierend,Chaudière standard,Caldaia standard
+7634,GWAERZW1,Heizkessel kondensierend,Chaudière à condensation,Caldaia a condensazione
+7634,GWAERZW2,Heizkessel kondensierend,Chaudière à condensation,Caldaia a condensazione
+7640,GWAERZW1,Wärmekraftkopplungsanlage,Couplage chaleur-force,Cogenerazione elettrica-termica
+7640,GWAERZW2,Wärmekraftkopplungsanlage,Couplage chaleur-force,Cogenerazione elettrica-termica
+7650,GWAERZW1,Zentraler Elektroboiler,Boiler électrique central,Boiler centrale elettrico
+7650,GWAERZW2,Zentraler Elektroboiler,Boiler électrique central,Boiler centrale elettrico
+7651,GWAERZW1,Kleinboiler,Petit boiler,Piccolo boiler
+7651,GWAERZW2,Kleinboiler,Petit boiler,Piccolo boiler
+7660,GWAERZW1,Wärmetauscher,Echangeur de chaleur,Scambiatore per teleriscaldamento
+7660,GWAERZW2,Wärmetauscher,Echangeur de chaleur,Scambiatore per teleriscaldamento
+7699,GWAERZW1,Andere,Autre,Altro
+7699,GWAERZW2,Andere,Autre,Altro
+8011,GBAUP,Vor 1919,Avant 1919,<1919
+8012,GBAUP,1919-1945,1919-1945,1919-1945
+8013,GBAUP,1946-1960,1946-1960,1946-1960
+8014,GBAUP,1961-1970,1961-1970,1961-1970
+8015,GBAUP,1971-1980,1971-1980,1971-1980
+8016,GBAUP,1981-1985,1981-1985,1981-1985
+8017,GBAUP,1986-1990,1986-1990,1986-1990
+8018,GBAUP,1991-1995,1991-1995,1991-1995
+8019,GBAUP,1996-2000,1996-2000,1996-2000
+8020,GBAUP,2001-2005,2001-2005,2001-2005
+8021,GBAUP,2006-2010,2006-2010,2006-2010
+8022,GBAUP,2011-2015,2011-2015,2011-2015
+8023,GBAUP,Nach 2015,> 2015,>2015
+851,GVOLSCE,Gemäss amtlicher Vermessung,Selon mensuration officielle,Secondo la misurazione ufficiale
+852,GVOLSCE,Gemäss amtlicher Schätzung,Selon estimation officielle,Secondo la stima ufficiale
+852,GWAERSCEH1,Gemäss amtlicher Schätzung,Selon estimation officielle,Secondo la stima ufficiale
+852,GWAERSCEH2,Gemäss amtlicher Schätzung,Selon estimation officielle,Secondo la stima ufficiale
+852,GWAERSCEW1,Gemäss amtlicher Schätzung,Selon estimation officielle,Secondo la stima ufficiale
+852,GWAERSCEW2,Gemäss amtlicher Schätzung,Selon estimation officielle,Secondo la stima ufficiale
+853,GVOLSCE,Gemäss Gebäudeversicherung,Selon assurance immobilière,Secondo l'assicurazione immobiliare
+853,GWAERSCEH1,Gemäss Gebäudeversicherung,Selon assurance immobilière,Secondo l'assicurazione immobiliare
+853,GWAERSCEH2,Gemäss Gebäudeversicherung,Selon assurance immobilière,Secondo l'assicurazione immobiliare
+853,GWAERSCEW1,Gemäss Gebäudeversicherung,Selon assurance immobilière,Secondo l'assicurazione immobiliare
+853,GWAERSCEW2,Gemäss Gebäudeversicherung,Selon assurance immobilière,Secondo l'assicurazione immobiliare
+855,GWAERSCEH1,Gemäss Feuerungskontrolle,Selon contrôle chauffage,Secondo il controllo riscaldamento
+855,GWAERSCEH2,Gemäss Feuerungskontrolle,Selon contrôle chauffage,Secondo il controllo riscaldamento
+855,GWAERSCEW1,Gemäss Feuerungskontrolle,Selon contrôle chauffage,Secondo il controllo riscaldamento
+855,GWAERSCEW2,Gemäss Feuerungskontrolle,Selon contrôle chauffage,Secondo il controllo riscaldamento
+857,GVOLSCE,Gemäss Kontaktperson,Selon personne de contact,Secondo la persona di contacto
+857,GWAERSCEH1,Gemäss Kontaktperson,Selon personne de contact,Secondo la persona di contacto
+857,GWAERSCEH2,Gemäss Kontaktperson,Selon personne de contact,Secondo la persona di contacto
+857,GWAERSCEW1,Gemäss Kontaktperson,Selon personne de contact,Secondo la persona di contacto
+857,GWAERSCEW2,Gemäss Kontaktperson,Selon personne de contact,Secondo la persona di contacto
+858,GVOLSCE,Gemäss GEAK,Selon CECB,Secondo il CECE
+858,GWAERSCEH1,Gemäss GEAK,Selon CECB,Secondo il CECE
+858,GWAERSCEH2,Gemäss GEAK,Selon CECB,Secondo il CECE
+858,GWAERSCEW1,Gemäss GEAK,Selon CECB,Secondo il CECE
+858,GWAERSCEW2,Gemäss GEAK,Selon CECB,Secondo il CECE
+859,GVOLSCE,Andere,Autre,Altro
+859,GWAERSCEH1,Andere,Autre,Altro
+859,GWAERSCEH2,Andere,Autre,Altro
+859,GWAERSCEW1,Andere,Autre,Altro
+859,GWAERSCEW2,Andere,Autre,Altro
+860,GWAERSCEH1,Gemäss Volkszählung 2000,Selon recensement 2000,Secondo censimento 2000
+860,GWAERSCEH2,Gemäss Volkszählung 2000,Selon recensement 2000,Secondo censimento 2000
+860,GWAERSCEW1,Gemäss Volkszählung 2000,Selon recensement 2000,Secondo censimento 2000
+860,GWAERSCEW2,Gemäss Volkszählung 2000,Selon recensement 2000,Secondo censimento 2000
+864,GWAERSCEH1,Kantonale Daten/Gebäudeprogramm,Données cantonales/Programme Bât.,Dati cantonali/Programma Edifici
+864,GWAERSCEH2,Kantonale Daten/Gebäudeprogramm,Données cantonales/Programme Bât.,Dati cantonali/Programma Edifici
+864,GWAERSCEW1,Kantonale Daten/Gebäudeprogramm,Données cantonales/Programme Bât.,Dati cantonali/Programma Edifici
+864,GWAERSCEW2,Kantonale Daten/Gebäudeprogramm,Données cantonales/Programme Bât.,Dati cantonali/Programma Edifici
+865,GWAERSCEH1,Gemäss Daten der Gemeinde,Selon données communales,Secondo dati comunali
+865,GWAERSCEH2,Gemäss Daten der Gemeinde,Selon données communales,Secondo dati comunali
+865,GWAERSCEW1,Gemäss Daten der Gemeinde,Selon données communales,Secondo dati comunali
+865,GWAERSCEW2,Gemäss Daten der Gemeinde,Selon données communales,Secondo dati comunali
+869,GVOLSCE,Gemäss Baubewilligung,Selon permis de construire,Secondo la licenza
+869,GWAERSCEH1,Gemäss Baubewilligung,Selon permis de construire,Secondo la licenza
+869,GWAERSCEH2,Gemäss Baubewilligung,Selon permis de construire,Secondo la licenza
+869,GWAERSCEW1,Gemäss Baubewilligung,Selon permis de construire,Secondo la licenza
+869,GWAERSCEW2,Gemäss Baubewilligung,Selon permis de construire,Secondo la licenza
+870,GVOLSCE,Gemäss TLM,Selon MTP,Secondo il MTP
+870,GWAERSCEH1,Gemäss Versorgungswerk,Selon entreprise de distribution,Secondo l'impresa di erogazione
+870,GWAERSCEH2,Gemäss Versorgungswerk,Selon entreprise de distribution,Secondo l'impresa di erogazione
+870,GWAERSCEW1,Gemäss Versorgungswerk,Selon entreprise de distribution,Secondo l'impresa di erogazione
+870,GWAERSCEW2,Gemäss Versorgungswerk,Selon entreprise de distribution,Secondo l'impresa di erogazione
+871,GWAERSCEH1,Gemäss Minergie,Selon Minergie,Secondo Minergie
+871,GWAERSCEH2,Gemäss Minergie,Selon Minergie,Secondo Minergie
+871,GWAERSCEW1,Gemäss Minergie,Selon Minergie,Secondo Minergie
+871,GWAERSCEW2,Gemäss Minergie,Selon Minergie,Secondo Minergie
+878,GVOLSCE,Nicht bestimmbares Volumen,Volume non détérminable,Volume non determinabile
+901,GKSCE,"AV, DM.01","MO, MD01","MU, DM01"
+902,GKSCE,"AV, hergeleitet","MO, autres","MU, derivazione"
+903,GKSCE,Geometer,Géomètre conservateur,Geometra revisore
+904,GKSCE,Baugesuch,Demande permis constr.,domanda costruzione
+905,GKSCE,BFS,OFS,UST
+906,GKSCE,GeoPost,GeoPost,GeoPost
+909,GKSCE,Andere Datenquelle,Autre source,Altra fonte di dati
+961,GVOLNORM,Gemäss SIA-Norm 116,Selon norme SIA 116,Secondo la norma SIA 116
+962,GVOLNORM,Gemäss SIA-Norm 416,Selon norme SIA 416,Secondo la norma SIA 416
+969,GVOLNORM,Unbekannt,Inconnu,Non noto
+9901,STRSP,DE,DE,DE
+9902,STRSP,RM,RM,RM
+9903,STRSP,FR,FR,FR
+9904,STRSP,IT,IT,IT
+

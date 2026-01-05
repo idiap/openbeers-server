@@ -1,0 +1,112 @@
+{% extends "sqladmin/layout.html" %}
+{% block content %}
+<div class="col-12">
+  <div class="card">
+    <div class="card-header">
+        <b>Map</b>
+        <div style="width: 20px;"></div>
+        <input 
+            type="text"
+            class="form-control"
+            id="zone_name"
+            value="name"
+            style="width: 200px;"
+        >
+        <div style="width: 20px;"></div>
+        <select 
+            class="form-select"
+            id="municipality_name"
+            style="width: 200px;"
+        >
+            {%- for municipality_name in municipalities_names %}
+                <option value="{{ municipality_name }}">{{ municipality_name }}</option>
+            {%- endfor %}
+        </select>
+        </select>
+        <div style="width: 20px;"></div>
+        <button 
+            class="btn btn-info" 
+            onclick="save_zone()"
+        >
+            Save Zone
+        </button>
+    </div>
+    <div class="card-body">
+        <script src="https://unpkg.com/leaflet@1.6.0/dist/leaflet.js"></script>
+        <script src="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.js"></script>
+        <link href="https://unpkg.com/leaflet@1.6.0/dist/leaflet.css" rel="stylesheet"/>
+        <link rel="stylesheet" href="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.css">
+        <div id="map-component" style="height: 80vh;"></div>
+        <script>
+            var element = document.getElementById('map-component');
+            var map = L.map(element);
+            L.tileLayer('http://{s}.tile.osm.org/{z}/{x}/{y}.png', {
+                attribution: '&copy; <a href="http://osm.org/copyright">OpenStreetMap</a> contributors'
+            }).addTo(map);
+            var target = L.latLng('46.2324', '7.3604');
+
+            map.setView(target, 14);
+            L.marker(target).addTo(map);
+            var drawnItems = L.featureGroup().addTo(map);
+
+            map.addControl(new L.Control.Draw({
+                edit: {
+                    featureGroup: drawnItems,
+                    poly: {
+                        allowIntersection: false
+                    }
+                },
+                draw: {
+                    marker: false,
+                    circle: false,
+                    circlemarker: false,
+                    rectangle: true,
+                    polyline: false,
+                    polygon: {
+                        allowIntersection: false,
+                        showArea: true
+                    }
+                }
+            }));
+
+            map.on(L.Draw.Event.CREATED, function(event) {
+                var layer = event.layer;
+                if(layer instanceof L.Polygon) {
+                    drawnItems.addLayer(layer);
+                }
+            });
+
+            function save_zone() {
+                drawnItems.getLayers().forEach(function(layer) {
+                    const zone_name = document.getElementById('zone_name').value;
+                    const municipality_name = document.getElementById('municipality_name').value;
+                    if(layer instanceof L.Polygon) {
+                        const map_coordinates = layer.getLatLngs();
+                        console.log(map_coordinates)
+                        const map_zone = {
+                            name : zone_name,
+                            municipality_name : municipality_name,
+                            coordinates : map_coordinates[0]
+                        }
+                        fetch("/api/zone/new", {
+                            method: "POST",
+                            body: JSON.stringify(map_zone),
+                            headers: {"Content-type": "application/json; charset=UTF-8"}
+                          })
+                        .then((response) => response.json())
+                        .then((json) => {
+                            console.log(json);
+                            if (json.status == "ok") {
+                                window.location = '/admin/zone/details/' + json.zone_id;
+                            } else {
+                                alert('error: ' + json.message);
+                            }
+                        });
+                    }
+                })
+            }
+        </script>
+    </div>
+  </div>
+</div>
+{% endblock %}

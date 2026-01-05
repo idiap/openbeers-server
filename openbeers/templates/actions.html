@@ -1,0 +1,256 @@
+{% extends "sqladmin/layout.html" %}
+{% block content %}
+<div class="col-12">
+<div class="card">
+    <div class="card-header">
+    <h3 class="card-title">Actions</h3>
+    </div>
+    <div class="card-body border-bottom py-3">
+        <form action="/admin/actions" method="POST">
+            <style>
+                .col {max-width: 300px;}
+            </style>
+            <hr/>
+            <div class="row">
+                <div class="col">
+                    <h3>Database</h3>
+                </div>
+                <div class="col">
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-drop-all-tables"
+                            value="Drop All Tables"
+                            class="btn text-bg-danger"
+                        >
+                    </div>
+                </div>
+            </div>
+            <hr/>
+            <div class="row">
+                <div class="col">
+                    <h3>World Data</h3>
+                </div>
+                <div class="col">
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-import-world-data"
+                            value="Import World Data"
+                            class="btn text-bg-primary"
+                        >
+                    </div>
+                </div>
+            </div>
+            <hr/>
+            <div class="row">
+                <div class="col">
+                    <h3>Municipality</h3>
+                </div>
+                <div class="col">
+                    <div class="row">
+                        <label>Zone file:</label>
+                    </div>
+                    <div class="row">
+                        <select class="form-select" name="zone_file">
+                            {%- for zone_file in zone_files %}
+                                <option value="{{ zone_file }}">{{ zone_file }}</option>
+                            {%- endfor %}
+                        </select>
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-import-zone-file"
+                            value="Import Zone File"
+                            class="btn text-bg-primary"
+                        >
+                    </div>
+                </div>
+            </div>
+            <hr/>
+            <div class="row">
+                <div class="col">
+                    <h3>Energy Data</h3>
+                </div>
+                <div class="col">
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-import-energy-historical"
+                            value="Import Historical Data"
+                            class="btn text-bg-primary"
+                        >
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-import-pv-installations"
+                            value="Import PV Installations"
+                            class="btn text-bg-primary"
+                        >
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-delete-pv-installations"
+                            value="Delete PV Installations"
+                            class="btn text-bg-danger"
+                        >
+                    </div>
+                </div>
+            </div>
+            <hr/>
+            <div class="row">
+                <div class="col">
+                    <h3>Zone Data</h3>
+                </div>
+                <div class="col">
+                    <div class="row">
+                        <label>Zone:</label>
+                    </div>
+                    <div class="row">
+                        <select class="form-select" name="zone_id">
+                            {%- for zone in zones %}
+                                <option value="{{ zone.id }}">{{ zone.name }}</option>
+                            {%- endfor %}
+                        </select>
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-import-zone-data"
+                            value="Import Zone Data"
+                            class="btn text-bg-primary"
+                        >
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-import-zone-data-worker"
+                            value="Import Zone Data (Worker)"
+                            class="btn text-bg-primary"
+                        >
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-export-regbl-zone-data"
+                            value="Export RegBL Zone Data"
+                            class="btn text-bg-primary"
+                        >
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-delete-zone-data"
+                            value="Delete Zone Data"
+                            class="btn text-bg-danger"
+                        >
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-import-zone-buildings"
+                            value="Import Zone Buildings (Worker)"
+                            class="btn text-bg-primary"
+                        >
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-delete-zone-buildings"
+                            value="Delete Zone Buildings"
+                            class="btn text-bg-danger"
+                        >
+                    </div>
+                </div>
+            </div>
+            <hr/>
+            <div class="row">
+                <div class="col">
+                    <h3>Zone Data (Batch)</h3>
+                </div>
+                <div class="col">
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-import-all-data-single"
+                            value="Import Zones Data (Single Worker)"
+                            class="btn text-bg-primary"
+                        >
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-import-all-data-multiple"
+                            value="Import Zones Data (Multiple Workers)"
+                            class="btn text-bg-primary"
+                        >
+                    </div>
+                </div>
+            </div>
+            <hr/>
+            <div class="row">
+                <div class="col">
+                    <h3>Simulation</h3>
+                </div>
+                <div class="col">
+                    <div class="row">
+                        <label>Zone:</label>
+                    </div>
+                    <div class="row">
+                        <select
+                            class="form-select"
+                            name="simulation_zone_id"
+                        >
+                            {%- for zone in zones %}
+                                <option value="{{ zone.id }}">{{ zone.name }}</option>
+                            {%- endfor %}
+                        </select>
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-create-zone-simulations"
+                            value="Create Zone Simulations"
+                            class="btn text-bg-primary"
+                        >
+                    </div>
+                    <div class="row">
+                        <label>Simulation:</label>
+                    </div>
+                    <div class="row">
+                        <select
+                            class="form-select"
+                            name="simulation_id"
+                        >
+                            {%- for simulation in simulations %}
+                                <option value="{{ simulation.id }}">{{ simulation.name }}</option>
+                            {%- endfor %}
+                        </select>
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-run-simulation"
+                            value="Run CitySim Simulation"
+                            class="btn text-bg-warning"
+                        >
+                    </div>
+                    <div class="row">
+                        <input
+                            type="submit"
+                            name="action-delete-simulation"
+                            value="Delete CitySim Simulation"
+                            class="btn text-bg-danger"
+                        >
+                    </div>
+                </div>
+            </div>
+            <hr/>
+        </form>
+    </div>
+</div>
+</div>
+{% endblock %}

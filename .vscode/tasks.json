@@ -1,0 +1,8 @@
+{
+    "version": "2.0.0",
+    "tasks": [{
+        "label": "redis-server",
+        "command": "pixi run redis-server",
+        "type": "shell",
+    }]
+}

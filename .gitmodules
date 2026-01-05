@@ -1,0 +1,12 @@
+[submodule "triangle"]
+	path = triangle
+	url = https://github.com/drufat/triangle
+[submodule "openbeers/basopra"]
+	path = openbeers/basopra
+	url = https://github.com/idiap/openbeers-basopra.git
+[submodule "data-dev"]
+	path = data-dev
+	url = https://github.com/idiap/openbeers-data.git
+[submodule "citysim-slurm-py"]
+	path = citysim-slurm-py
+	url = https://github.com/idiap/citysim-slurm-py.git

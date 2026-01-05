@@ -1,0 +1,245 @@
+!openbeers_config
+data: /data
+database: postgresql://postgres:postgres@openbeers.database:5432/openbeers
+read_only: true
+backend_host: 0.0.0.0
+backend_port: 8000
+backend_workers: 16
+citysim_path: /citysim/bin/CitySim
+data_workers: 8
+data_worker_timeout: 10000.
+simulation_workers: 10
+simulation_worker_timeout: 43200.
+redis_host: redis
+redis_port: 6379
+redis_db: 0
+redis_cache: true
+remote_enable: true
+remote_simulations_path: /remote/simulations
+remote_citysim_slurm_host: http://localhost:8003
+data_sources:
+  - !data_source
+    name: map.geo.admin
+    title: Swisstopo - Federal Office of Topography
+    type: STAC
+    url: https://data.geo.admin.ch/api/stac/v0.9/collections
+    metadata_url: https://api3.geo.admin.ch/rest/services/api/MapServer
+    datasets:
+      - ch.swisstopo.swissboundaries3d
+      #- ch.swisstopo.swissaltiregio
+      - ch.swisstopo.swissalti3d
+      - ch.swisstopo.swissbuildings3d_3_0
+      - ch.swisstopo.swisstlm3d
+      - ch.swisstopo.swisstlmregio
+      - ch.swisstopo.swissnames3d
+  - !data_source
+    name: sit.vs.ch
+    title: CC GEO - Cadaster
+    type: RemoteFile
+    url: https://sitonline.vs.ch/OpenData/MO.zip
+    datasets:
+      - ch.amtliche.vermessung
+  - !data_source
+    name: ch.bfs
+    title: OFS - RegBL
+    type: GeoAdminAPI
+    url: https://api3.geo.admin.ch/rest/services/api/MapServer/
+    datasets:
+      - ch.bfs.gebaeude_wohnungs_register
+  - !data_source
+    name: ch.bfs.madd
+    title: OFS - RegBL (MADD)
+    type: MADD
+    url: https://madd.bfs.admin.ch
+    datasets:
+      - ch.bfs.gebaeude_wohnungs_register.madd
+  - !data_source
+    name: vs.en.sefh
+    title: SEFH - Energy aggregated
+    type: CSVFileRepo
+    path: /data/data_sefh/
+    datasets:
+      - dist_dhn_2024_10_08
+      - dist_electricity_2024_10_08
+      - dist_gaz_2024_10_08
+      - prod_pv_2024_11_12
+datasets:
+  - !dataset
+    name: ch.swisstopo.swissboundaries3d
+    feature_filter_regex:
+      - swissboundaries3d_2024-01
+    layers:
+      - !layer
+        name: swissboundaries3d
+        type: geometry
+        asset_filter_regex:
+          - swissboundaries3d_2024-01_2056_5728.gpkg.zip
+        sub_layers_names:
+          tlm_landesgebiet: swissboundaries3d:country
+          tlm_kantonsgebiet: swissboundaries3d:region
+          tlm_bezirksgebiet: swissboundaries3d:district
+          tlm_hoheitsgebiet: swissboundaries3d:municipality
+        per_type_layer: false
+        existing_objects: true
+        translate_objects_names:
+          Schweiz: "Suisse / Schweiz / Svizzera"
+          Valais: "Valais / Wallis"
+  # - !dataset
+  #   name: ch.swisstopo.swissaltiregio
+  #   feature_filter_regex:
+  #     - swissaltiregio
+  #   layers:
+  #     - !layer
+  #       name: swissaltiregio
+  #       type: elevation
+  #       asset_filter_regex:
+  #         - swissaltiregio_2056_5728.tif
+  - !dataset
+    name: ch.swisstopo.swissalti3d
+    feature_filter_regex:
+      - swissalti3d_2020_....-....
+      - swissalti3d_2021_....-....
+      - swissalti3d_2022_....-....
+      - swissalti3d_2023_....-....
+      - swissalti3d_2024_....-....
+    layers:
+      # - !layer
+      #   name: swissalti3d_0m5
+      #   type: elevation
+      #   asset_filter_regex:
+      #     - swissalti3d_...._....-...._0.5_2056_5728.tif
+      - !layer
+        name: swissalti3d_2m0
+        type: elevation
+        asset_filter_regex:
+          - swissalti3d_...._....-...._2_2056_5728.tif
+  - !dataset
+    name: ch.swisstopo.swissbuildings3d_3_0
+    feature_filter_regex:
+      - swissbuildings3d_3_0_2020_....-..
+      - swissbuildings3d_3_0_2021_....-..
+      - swissbuildings3d_3_0_2022_....-..
+      - swissbuildings3d_3_0_2023_....-..
+      - swissbuildings3d_3_0_2024_....-..
+    layers:
+      - !layer
+        name: swissbuildings3d
+        type: geometry
+        asset_filter_regex:
+          - swissbuildings3d_3_0_...._....-.._2056_5728.gdb.zip
+        per_type_layer: false
+        sub_layers_names:
+          Floor: swissbuildings3d:floor
+          Wall: swissbuildings3d:wall
+          Roof: swissbuildings3d:roof
+          Building_solid: swissbuildings3d:building_solid
+      # - !layer
+      #   name: swissbuildings3d:solid
+      #   type: geometry
+      #   asset_filter_regex:
+      #     - swissbuildings3d_3_0_...._....-.._2056_5728.gdb.zip
+      #   sub_layers_names:
+      #     Building_solid: swissbuildings3d:solid:building
+      #     Roof_solid: swissbuildings3d:solid:roof
+  - !dataset
+    name: ch.swisstopo.swisstlm3d
+    feature_filter_regex:
+      - swisstlm3d_2024-03
+    layers:
+      - !layer
+        name: swisstlm3d
+        type: geometry
+        asset_filter_regex:
+          - swisstlm3d_....-.._2056_5728.gpkg.zip
+        sub_layers_names:
+          tlm_bb_bodenbedeckung: swisstlm3d:ground_cover
+          tlm_bb_einzelbaum_gebuesch: swisstlm3d:trees
+          tlm_bauten_gebaeude_footprint: swisstlm3d:building_footprints
+          tlm_bauten_leitung: swisstlm3d:electric_lines
+          tlm_bauten_staubaute: swisstlm3d:dams
+        per_type_layer: false
+  - !dataset
+    name: ch.swisstopo.swisstlmregio
+    feature_filter_regex:
+      - swisstlmregio_2024
+    layers:
+      - !layer
+        name: swisstlmregio
+        type: geometry
+        asset_filter_regex:
+          - swisstlmregio_...._2056.gpkg.zip
+  - !dataset
+    name: ch.swisstopo.swissnames3d
+    feature_filter_regex:
+      - swissnames3d_2024
+    layers:
+      - !layer
+        name: swissnames3d
+        type: geometry
+        asset_filter_regex:
+          - swissnames3d_...._2056.gdb.zip
+  - !dataset
+    name: ch.amtliche.vermessung
+    title: Swiss Cadastral Surveying
+    description: The Swiss cadastral survey safeguards landownership and is the basis for numerous other geographic information tools and applications for both professional and private use. 
+    provider: CC GEO - Service de la géoinformation
+    license: proprietary
+    items_url: https://sitonline.vs.ch/OpenData/MO.zip
+    webpage_url: https://www.cadastre.ch/
+    layers:
+      - !layer
+        name: land_register:ground_cover
+        type: geometry
+        per_type_layer: false
+        sub_layers_names:
+          Couverture_du_sol: land_register:ground_cover
+      - !layer
+        name: land_register:land_plots
+        type: geometry
+        per_type_layer: false
+        sub_layers_names:
+          Bien_fonds: land_register:land_plots
+  - !dataset
+    name: ch.bfs.gebaeude_wohnungs_register
+    title: RegBL - Federal Register of Buildings and Dwellings
+    description: RDB data provides a view of the current buildings and dwellings stock of Switzerland, continuously updated by communal building departments.
+    provider: BFS / OFS - Federal Statistical Office
+    license: proprietary
+    items_url: https://api3.geo.admin.ch/rest/services/api/MapServer/
+    webpage_url: https://www.bfs.admin.ch/bfs/en/home/registers/federal-register-buildings-dwellings.html
+  - !dataset
+    name: ch.bfs.gebaeude_wohnungs_register.madd
+    title: RegBL - Federal Register of Buildings and Dwellings
+    description: RDB data provides a view of the current buildings and dwellings stock of Switzerland, continuously updated by communal building departments.
+    provider: BFS / OFS - Federal Statistical Office
+    license: proprietary
+    items_url: https://madd.bfs.admin.ch
+    webpage_url: https://www.bfs.admin.ch/bfs/en/home/registers/federal-register-buildings-dwellings.html
+  - !dataset
+    name: dist_dhn_2024_10_08
+    title: dist_dhn_2024_10_08
+    description: dist_dhn_2024_10_08
+    provider: SEFH - Service de l'énergie et des forces hydrauliques
+    license: proprietary
+    webpage_url: https://www.vs.ch/web/energie
+  - !dataset
+    name: dist_electricity_2024_10_08
+    title: dist_electricity_2024_10_08
+    description: dist_electricity_2024_10_08
+    provider: SEFH - Service de l'énergie et des forces hydrauliques
+    license: proprietary
+    webpage_url: https://www.vs.ch/web/energie
+  - !dataset
+    name: dist_gaz_2024_10_08
+    title: dist_gaz_2024_10_08
+    description: dist_gaz_2024_10_08
+    provider: SEFH - Service de l'énergie et des forces hydrauliques
+    license: proprietary
+    webpage_url: https://www.vs.ch/web/energie
+  - !dataset
+    name: prod_pv_2024_11_12
+    title: prod_pv_2024_11_12
+    description: prod_pv_2024_11_12
+    provider: SEFH - Service de l'énergie et des forces hydrauliques
+    license: proprietary
+    webpage_url: https://www.vs.ch/web/energie
